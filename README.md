@@ -1,4 +1,4 @@
-# Tesina QoE — EDA & Dashboard de Mediciones Reales
+# Tesina QoE - EDA & Dashboard de Mediciones Reales
 
 Análisis exploratorio y dashboard interactivo de métricas de red monitoreadas con `monitor_red.py` durante el período **4 abr – 8 may 2026** (dos máquinas: PC Windows + VM Ubuntu 22.04).
 
