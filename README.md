@@ -2,7 +2,7 @@
 
 Análisis exploratorio y dashboard interactivo de métricas de red monitoreadas con `monitor_red.py` durante el período **4 abr – 8 may 2026** (dos máquinas: PC Windows + VM Ubuntu 22.04).
 
-Continuación de [`tesina-qoe-mvp`](https://github.com/rodeskylite/tesina-qoe-mvp) — aquí se trabaja con datos reales en lugar del dataset sintético.
+Continuación de [`tesina-qoe-mvp`](https://github.com/rodeskylite/tesina-qoe-mvp) - aquí se trabaja con datos reales en lugar del dataset sintético.
 
 ---
 
