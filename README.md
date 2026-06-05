@@ -95,5 +95,5 @@ jupyter lab
 
 ## Programa
 
-MACI — Magíster en Ciencia de Datos para la Innovación  
+MACI - Magíster en Ciencia de Datos para la Innovación  
 Universidad de Concepción · 2026
